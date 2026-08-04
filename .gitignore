@@ -1,0 +1,5 @@
+.env
+langchain_models/AI_Models/HuggingFace/
+__pycache__/
+*.pyc
+.venv/
