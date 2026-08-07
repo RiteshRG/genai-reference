@@ -1,74 +1,43 @@
-# GenAI Learning Journey
+# GenRefer – GenAI Learning Journey
 
-This repository is part of my learning journey into Generative AI and LangChain. I am building hands-on experience by exploring core concepts, trying real examples, and documenting what I learn along the way.
+**GenRefer** is my personal repository for learning and experimenting with **Generative AI**, **LangChain**, and the concepts used to build modern AI applications.
 
-## My Goal
+The goal of this repository is to understand GenAI through hands-on examples, small projects, and well-documented code. As I learn new topics, I organize them into dedicated folders with practical implementations and notes.
 
-My aim is to understand how modern GenAI systems work by practicing with:
+## 🚀 What You'll Find
+
+This repository will gradually cover topics such as:
 
 - Large Language Models (LLMs)
 - Chat Models
+- Prompt Engineering
+- Prompt Templates
 - Embeddings
-- Prompt-based interactions
-- Semantic similarity and retrieval concepts
+- Output Parsers
+- Vector Stores
+- Retrievers
+- Retrieval-Augmented Generation (RAG)
+- AI Agents
+- LangChain Components
+- Other GenAI concepts and experiments
 
-## What I Have Done So Far
+## 📂 Repository Structure
 
-This journey has helped me get familiar with the basics of GenAI workflows.
+```text
+GenRefer/
+├── langchain_models/
+├── langchain_prompts/
+├── ...
+```
 
-### 1. Environment Setup
-- Created a local project folder for GenAI experiments
-- Installed and configured Python dependencies
-- Set up environment variables for API-based model access
+Each topic is organized into its own folder with examples, explanations, and practical implementations.
 
-### 2. LLM Basics
-- Explored simple LLM usage through LangChain
-- Learned how to send prompts and receive model responses
+## 🎯 Purpose
 
-### 3. Chat Models
-- Tried chat-based integrations using different providers
-- Understood the difference between plain LLMs and chat-oriented models
+This repository serves as my personal reference guide and learning journal. Every example is designed to help me understand GenAI concepts by building them from scratch, documenting key ideas, and practicing real-world use cases.
 
-### 4. Embeddings and Similarity
-- Learned how embeddings convert text into numerical vectors
-- Practiced document similarity using embedding models
-- Explored the idea of semantic matching rather than simple keyword matching
+As my learning progresses, this repository will continue to grow with new topics, examples, and projects.
 
-### 5. Project Organization
-- Organized examples into folders for:
-  - LLMs
-  - Chat Models
-  - Embeddings
-- Added a simple structure to support further learning and experimentation
+---
 
-## Current Learning Focus
-
-I am currently focusing on understanding:
-
-- How LangChain connects models and prompts
-- How embeddings support retrieval and search
-- How different model providers work in practice
-- How to build simple GenAI applications step by step
-
-## Repository Structure
-
-- langchain_models/1.LLMs/ - basic LLM examples
-- langchain_models/2.ChatModels/ - chat model examples
-- langchain_models/EmbeddedModels/ - embedding and similarity examples
-- langchain_models/requirements.txt - project dependencies
-
-## Next Steps
-
-In the next phase of my learning, I plan to explore:
-
-- Prompt templates
-- Output parsers
-- Vector stores and retrievers
-- RAG (Retrieval-Augmented Generation)
-- More practical GenAI applications
-
-## Notes
-
-This repository is a personal learning record. It is meant to grow as I continue exploring Generative AI and LangChain.
-
-> This is not just a code collection; it is a reflection of my learning journey in GenAI.
+⭐ If you're also learning GenAI and LangChain, feel free to explore, learn, and build along with this repository.
