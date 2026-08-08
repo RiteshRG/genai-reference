@@ -1,0 +1,5 @@
+python
+typing
+langchain-groq
+dotenv
+pydantic
