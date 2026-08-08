@@ -25,12 +25,40 @@ This repository will gradually cover topics such as:
 
 ```text
 GenRefer/
-├── langchain_models/
-├── langchain_prompts/
+├── 01_langchain_models/
+├── 02_langchain_prompts/
+├── 03_langchain_structured_output/
 ├── ...
 ```
 
 Each topic is organized into its own folder with examples, explanations, and practical implementations.
+
+### 03_langchain_structured_output
+
+This folder contains the structured-output learning path for LangChain and GenAI applications.
+
+The main goal is to show how an LLM can be guided to return data in a strict shape through `with_structured_output()` instead of producing loose free-form text.
+
+The examples in this folder cover:
+
+- `TypedDict`-based schema definitions for simple structured response shapes.
+- `Pydantic` models for validation-friendly object definitions.
+- JSON Schema dictionaries for language-independent, contract-style data definitions.
+- Practical `ChatGroq` and `LangChain` calls that bind those schemas to a model using `with_structured_output()`.
+
+The files inside this folder include:
+
+- `01_typeddict_demo.py` — a basic `TypedDict` schema example.
+- `02_with_structured_output_typeddict.py` — a LangChain `with_structured_output()` example using `TypedDict`.
+- `03_pydantic_demo.py` — a standalone Pydantic validation and serialization example.
+- `04_with_structured_output_pydantic.py` — a LangChain structured-output example using a Pydantic-style schema contract.
+- `05_with_structured_output_json.py` — a JSON Schema-driven structured-output demonstration.
+- `langchain_with_structured_output_notes.md` — notes about `with_structured_output()`, JSON mode, and tool-calling patterns.
+- `genai_structured_output_schema_notes.md` — deeper notes about schema design using `TypedDict`, `Pydantic`, and JSON Schema.
+- `json_shema.json` — a sample JSON Schema artifact for structured output.
+- `requirements.txt` — dependencies used by the examples.
+
+This section is part of the repository’s structured-output journey, where the student learns how schema definitions connect to model responses and application-level data contracts.
 
 ## 🎯 Purpose
 
