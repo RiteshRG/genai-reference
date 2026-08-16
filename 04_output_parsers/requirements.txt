@@ -1,0 +1,4 @@
+langchain-huggingface
+dotenv
+langchain-groq
+langchain
